@@ -18,7 +18,7 @@ let x = createBrowserRouter([
     ]
   }
 ],{
-  basename:'makeUp'
+  basename:'makep'
 })
 
 
