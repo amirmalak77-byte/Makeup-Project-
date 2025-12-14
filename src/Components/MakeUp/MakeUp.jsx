@@ -19,7 +19,7 @@ export default function MakeUp() {
             </p>
           </div>
 
-          <div className="header mt-5 vh-100">
+          <div className="header mt-5 vh-100 w-100">
             <div className="photo">
               <img src={cover1} alt="" />
             </div>

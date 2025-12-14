@@ -22,6 +22,7 @@ export default function Footer() {
     <li>
       <a href="https://www.linkedin.com/in/amir-malak-f7f23b221/"><i className="fa-brands fa-linkedin text-primary fs-2" /></a>
     </li>
+  
   </ul>
 </div>
 
